@@ -1,7 +1,7 @@
 {
   "sdk_version": "1.1.0",
   "native_runtime_abi": 5,
-  "native_library_sha256": "c08eba29923275cb28d01106ec00c35f2063c0001a3d951771276810e138e444",
+  "native_library_sha256": "85cc3a650764e035f77ed6311b2787efda21de41d0098a625c97dd17c8c5bf56",
   "prepared_targets": [
     "qcs8550_qnn248",
     "qcs8625_qnn248",
